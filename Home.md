@@ -1,0 +1,1 @@
+这个BGABanner添加到ListView作为HeadView时，图片显示不出来，作者解决一下啊。。
